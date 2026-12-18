@@ -112,4 +112,4 @@ Mobil uygulama üzerinden yapılan işyeri ödemelerinin hacmini **bir yıl içi
 
 | Risk | Olasılık | Önlem |
 | --- | --- | --- |
-| Uygulama şifresi ele geçirilmiş bir cihazda limitin yükseltilmesi | Düşük | Limit değişikliğinde yeniden doğrulama; Risk ve Uyum'un belirlediği üst sınır; sonradan risk incelemesi |
+| Uygulama şifresi ele geçirilmiş bir cihazda limitin yükseltilmesi | Düşük | Limit değişikliğinde yeniden doğrulama; Risk ve Uyum'un belirlediği üst sınır; limit değişikliğinde kullanıcıya anlık bildirim (FR-26); sonradan risk incelemesi |
