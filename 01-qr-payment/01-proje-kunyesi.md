@@ -15,6 +15,16 @@ Mobil uygulama üzerinden yapılan işyeri ödemelerinin hacmini **bir yıl içi
 
 Kullanıcıların mağazada, işyerinin gösterdiği karekodu uygulamayla okutarak bakiyelerinden ödeme yapabilmesi.
 
+## 3a. Çözüm alternatifleri
+
+| Seçenek | Artı | Eksi |
+| --- | --- | --- |
+| A) Karekod ile ödeme | Kart gerektirmez; ortak TR Karekod standardı sayesinde daha hızlı ve düşük maliyetle devreye alınabilir (varsayım) | Kasada temassız karta göre daha fazla adım |
+| B) Bakiyeye bağlı ön ödemeli kart | Kasada tek dokunuşla en hızlı deneyim | Kart programı, basım ve kart kuruluşu anlaşması gerektirir; maliyetli ve uzun |
+| C) Hiçbir şey yapmamak | Maliyet yok | Mağaza ödemeleri bankalara gitmeye devam eder |
+
+**Öneri:** İlk sürümde A, yol haritasında B. Karekod akışı, kart deneyimine yaklaşmak için adım sayısını en aza indirecek şekilde tasarlanacak.
+
 ## 4. Kapsam
 
 ### Kapsam içi
@@ -46,6 +56,7 @@ Kullanıcıların mağazada, işyerinin gösterdiği karekodu uygulamayla okutar
 - Çözüm, 6493 sayılı Kanun ve TCMB düzenlemelerine uygun olmalı.
 - Müşteri verileri KVKK'ya uygun saklanmalı.
 - Ödeme işlemi en fazla 3 saniyede tamamlanmalı.
+- Kasada uygulamayı açmaktan ödeme onayına en fazla 2 dokunuş
 
 ## 6. Paydaşlar
 
@@ -90,3 +101,4 @@ Kullanıcıların mağazada, işyerinin gösterdiği karekodu uygulamayla okutar
 | Karar | Gerekçe |
 | --- | --- |
 | İlk sürümde yalnızca dinamik karekod desteklenecek: tutarı satıcı girer, her işlem için tek kullanımlık karekod oluşur | Tutarı müşterinin girmesi, yanlış ya da eksik tutar nedeniyle satıcıyı mağdur edebilir. Dinamik karekod tutarı ve işlemi eşleştirerek bu riski ve dolandırıcılık riskini azaltır, akışı sadeleştirir |
+| İlk sürümde karekod, yol haritasında ön ödemeli kart | Kart deneyimi kasada daha hızlı, ancak karekod daha kısa sürede ve daha düşük maliyetle devreye alınabilir. Adım farkı tasarımla azaltılacak |
