@@ -36,3 +36,8 @@ Karekodlu ödemeler için limit kurallarını, şüpheli işlem kriterlerini, uy
 
 ## Kapanış
 10. Sormadığım ama bilmem gereken bir şey var mı? Bu konuda başka kiminle konuşmalıyım?
+
+## Sonuç notu
+
+- Soru 7 (10.000 TL üzeri işlemler durdurulacak mı?): Ödemeyi bekletmeden sonradan inceleme kararı alındı. Bkz. Proje Künyesi, Kararlar.
+- Soru 9 (aynı karekodla çift ödeme): BRD'de FR-05 olarak gereksinime dönüştü.
