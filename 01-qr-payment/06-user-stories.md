@@ -2,6 +2,7 @@
 
 **İlgili doküman:** BRD v1.0 (05) · Her story'nin "Kaynak" satırı karşıladığı BRD gereksinimlerini gösterir.
 **Öncelik:** Must / Should (MoSCoW)
+**Jira:** Story'ler Jira'da "Karekod ile Ödeme" alanında aynı numaralarla takip ediliyor. Epic'ler QR-1 – QR-5 numaralarını taşıyor.
 
 Not: Örneklerdeki tutar ve limit değerleri (ör. üst sınır 20.000 TL) test için seçilmiş örneklerdir; gerçek değerler Risk ve Uyum tarafından belirlenecek (Proje Künyesi, Açık sorular).
 
@@ -19,7 +20,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ## Epic E1: Ödemenin başlatılması
 
-### QR-1 Kısayolla kamerayı açma
+### QR-6 Kısayolla kamerayı açma
 **Müşteri olarak**, ana ekrandan tek dokunuşla karekod kamerasını açmak **istiyorum**, **böylece** kasada beklemeden ödemeye başlayabileyim.
 
 **Kabul kriterleri**
@@ -28,7 +29,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-01, NFR-02
 
-### QR-2 Karekodu okutma
+### QR-7 Karekodu okutma
 **Müşteri olarak**, POS ekranındaki karekodu okutarak ödemeyi başlatmak **istiyorum**, **böylece** tutarı ya da işyeri bilgisini elle girmek zorunda kalmayayım.
 
 **Kabul kriterleri**
@@ -38,7 +39,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-02, FR-04, FR-05
 
-### QR-3 İşlem kodunu elle girme
+### QR-8 İşlem kodunu elle girme
 **Müşteri olarak**, karekod okunamadığında POS ekranındaki işlem kodunu elle girmek **istiyorum**, **böylece** kamera ya da ekrandaki bir sorun yüzünden ödemeden vazgeçmek zorunda kalmayayım.
 
 **Kabul kriterleri**
@@ -47,7 +48,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Should · **Kaynak:** FR-03
 
-### QR-4 Okuma hatalarının izlenmesi
+### QR-9 Okuma hatalarının izlenmesi
 **Ürün Müdürü olarak**, başarısız karekod okuma oranını görmek **istiyorum**, **böylece** elle kod girişinin önceliğini veriye dayanarak belirleyebileyim.
 
 **Kabul kriterleri**
@@ -60,7 +61,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ## Epic E2: Onay ve kontroller
 
-### QR-5 Onay ekranı ve biyometrik onay
+### QR-10 Onay ekranı ve biyometrik onay
 **Müşteri olarak**, ödemeyi onaylamadan önce işyeri adını ve tutarı görmek ve parmak izi ya da yüz tanımayla onaylamak **istiyorum**, **böylece** yanlış işyerine ya da yanlış tutarı ödemeyeyim ve telefonumu başkası kullanamasın.
 
 **Kabul kriterleri**
@@ -70,7 +71,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-06, FR-07, FR-28
 
-### QR-6 Onay zaman aşımı
+### QR-11 Onay zaman aşımı
 **Müşteri olarak**, onay vermediğim bir ödemenin belirli bir süre sonra iptal edilmesini **istiyorum**, **böylece** yarım kalan bir işlem beklemediğim bir anda gerçekleşmesin.
 
 **Kabul kriterleri**
@@ -79,7 +80,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-08
 
-### QR-7 Yetersiz bakiye uyarısı
+### QR-12 Yetersiz bakiye uyarısı
 **Müşteri olarak**, bakiyem yetmediğinde bunu açıkça görmek **istiyorum**, **böylece** kasada başka bir ödeme yöntemine hemen geçebileyim.
 
 **Kabul kriterleri**
@@ -88,7 +89,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-09
 
-### QR-8 Günlük limit kontrolü
+### QR-13 Günlük limit kontrolü
 **Müşteri olarak**, belirlediğim günlük limitin aşılmasının engellenmesini **istiyorum**, **böylece** harcamamı kontrol altında tutabileyim.
 
 **Kabul kriterleri**
@@ -102,7 +103,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ## Epic E3: Ödemenin tamamlanması
 
-### QR-9 Ödemenin kaydedilmesi ve başarı ekranı
+### QR-14 Ödemenin kaydedilmesi ve başarı ekranı
 **Müşteri olarak**, ödeme tamamlandığında bunu gösteren bir ekran görmek ve bildirim almak **istiyorum**, **böylece** kasiyere ödemenin yapıldığını gösterebileyim.
 
 **Kabul kriterleri**
@@ -112,7 +113,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-12, FR-13, FR-23
 
-### QR-10 Ödeme onayının POS'ta görünmesi
+### QR-15 Ödeme onayının POS'ta görünmesi
 **Kasiyer olarak**, karekod ödemesinin onayını POS ekranında görmek **istiyorum**, **böylece** müşteriye fişi güvenle verebileyim.
 
 **Kabul kriterleri**
@@ -120,7 +121,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-14
 
-### QR-11 Bağlantı kopmasında tutarlılık
+### QR-16 Bağlantı kopmasında tutarlılık
 **Müşteri olarak**, ödeme sırasında bağlantım koparsa paramın kaybolmamasını ve ödemenin sonucunu öğrenmeyi **istiyorum**, **böylece** yanlışlıkla iki kez ödeme yapmayayım.
 
 **Kabul kriterleri**
@@ -130,7 +131,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-24, FR-05
 
-### QR-12 İşlem geçmişi
+### QR-17 İşlem geçmişi
 **Müşteri olarak**, karekod ödemelerimi işlem geçmişimde görmek **istiyorum**, **böylece** harcamalarımı kontrol edebileyim ve bir sorun olduğunda kanıt gösterebileyim.
 
 **Kabul kriterleri**
@@ -142,7 +143,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ## Epic E4: Limit yönetimi
 
-### QR-13 Günlük limiti belirleme
+### QR-18 Günlük limiti belirleme
 **Müşteri olarak**, günlük karekod limitimi kendim belirlemek **istiyorum**, **böylece** harcamamı istediğim seviyede tutabileyim.
 
 **Kabul kriterleri**
@@ -153,7 +154,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-15, FR-16, FR-17, FR-18
 
-### QR-14 Limit değişikliğinin kaydı ve bildirimi
+### QR-19 Limit değişikliğinin kaydı ve bildirimi
 **Müşteri olarak**, limitim değiştiğinde haberdar olmak **istiyorum**, **böylece** benim yapmadığım bir değişikliği hemen fark edebileyim.
 
 **Kabul kriterleri**
@@ -162,7 +163,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Must · **Kaynak:** FR-25, FR-26
 
-### QR-15 Üst sınır ve varsayılan limitin yönetimi
+### QR-20 Üst sınır ve varsayılan limitin yönetimi
 **Risk ve Uyum uzmanı olarak**, üst sınırı ve varsayılan limiti bir yönetim ekranından güncellemek **istiyorum**, **böylece** risk politikası değiştiğinde yazılım ekibine bağımlı kalmayayım.
 
 **Kabul kriterleri**
@@ -175,7 +176,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ## Epic E5: İşyeri ve risk
 
-### QR-16 İşyeri gün sonu listesi
+### QR-21 İşyeri gün sonu listesi
 **İşyeri sahibi olarak**, gün sonunda karekodla aldığım ödemelerin listesini görmek **istiyorum**, **böylece** kasa kapanışında hesabı tutturabileyim.
 
 **Kabul kriterleri**
@@ -184,7 +185,7 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 **Öncelik:** Should · **Kaynak:** FR-20
 
-### QR-17 Risk inceleme listesi
+### QR-22 Risk inceleme listesi
 **Risk ve Uyum uzmanı olarak**, 10.000 TL üzerindeki karekod ödemelerini bir listede görmek **istiyorum**, **böylece** şüpheli işlemleri sonradan inceleyebileyim.
 
 **Kabul kriterleri**
@@ -198,6 +199,6 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 ## Görevler 
 | ID | Görev | Kaynak |
 | --- | --- | --- |
-| QR-18 | Canlıya geçişten önce çağrı merkezi ekibine eğitim ver ve karekod sorunları için çözüm prosedürünü hazırla | TR-01 |
-| QR-19 | İşyerleri için kısa kullanım rehberini hazırla ve lansmandan önce ilet | TR-02 |
-| QR-20 | Risk ve Uyum ile Bilgi Güvenliği'nden canlıya geçiş onayını al | TR-03 |
+| QR-23 | Canlıya geçişten önce çağrı merkezi ekibine eğitim ver ve karekod sorunları için çözüm prosedürünü hazırla | TR-01 |
+| QR-24 | İşyerleri için kısa kullanım rehberini hazırla ve lansmandan önce ilet | TR-02 |
+| QR-25 | Risk ve Uyum ile Bilgi Güvenliği'nden canlıya geçiş onayını al | TR-03 |
