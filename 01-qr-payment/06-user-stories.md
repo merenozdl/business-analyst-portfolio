@@ -1,6 +1,6 @@
 # User Story'ler: Karekod ile Ödeme
 
-**İlgili doküman:** BRD v1.0 (05) · Her story'nin "Kaynak" satırı karşıladığı BRD gereksinimlerini gösterir.
+**İlgili doküman:** BRD v1.1 (05) · Her story'nin "Kaynak" satırı karşıladığı BRD gereksinimlerini gösterir.
 **Öncelik:** Must / Should (MoSCoW)
 **Jira:** Story'ler Jira'da "Karekod ile Ödeme" alanında aynı numaralarla takip ediliyor. Epic'ler QR-1 – QR-5 numaralarını taşıyor.
 

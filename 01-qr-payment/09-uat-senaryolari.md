@@ -74,7 +74,7 @@ UAT, geliştirilen çözümün **iş ihtiyacını karşılayıp karşılamadığ
 
 | Adım | İşlem | Beklenen sonuç |
 | --- | --- | --- |
-| 1 | Statik karekodu okut | "Bu karekod desteklenmiyor" ekranı açılır |
+| 1 | Statik karekodu okut | "Bu karekod türü desteklenmiyor" ekranı açılır |
 | 2 | Bakiyeyi kontrol et | Bakiye değişmemiştir, ödeme başlamamıştır |
 
 ### UAT-04 Ödenmiş karekodla ikinci ödeme
@@ -83,7 +83,7 @@ UAT, geliştirilen çözümün **iş ihtiyacını karşılayıp karşılamadığ
 
 | Adım | İşlem | Beklenen sonuç |
 | --- | --- | --- |
-| 1 | Aynı karekodu tekrar okut | "Bu ödeme zaten yapıldı" ekranı açılır |
+| 1 | Aynı karekodu tekrar okut | "Bu karekodla ödeme zaten yapıldı" ekranı açılır |
 | 2 | Bakiyeyi kontrol et | İkinci kez para düşülmemiştir |
 
 ### UAT-05 Başarısız okuma denemelerinin kaydı
