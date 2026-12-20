@@ -1,6 +1,6 @@
 # İş Gereksinimleri Dokümanı (BRD): Karekod ile Ödeme
 
-**Kurum:** PayKolay · **Doküman sahibi:** Mehmet Eren Özdil, İş Analisti · **Sürüm:** 1.0
+**Kurum:** PayKolay · **Doküman sahibi:** Mehmet Eren Özdil, İş Analisti · **Sürüm:** 1.1
 **İlgili dokümanlar:** Proje Künyesi (01), BPMN as-is (02), BPMN to-be (03), Gap Analizi (04)
 
 Öncelik: **M** Must · **S** Should · **C** Could · **W** Won't (bu sürümde değil)
@@ -34,8 +34,7 @@ Kaynak: **G** = Gap Analizi satırı · **K** = Proje Künyesi kararı
 | FR-03 | Karekod okunamazsa uygulama, POS ekranında gösterilen işlem kodunun elle girilmesine izin vermeli | S | G5 |
 | FR-04 | Statik karekod okutulduğunda uygulama ödemeyi başlatmamalı ve "Bu karekod türü desteklenmiyor" mesajı göstermeli | M | K: dinamik karekod |
 | FR-05 | Daha önce ödemesi yapılmış bir dinamik karekodla ikinci ödeme yapılamamalı; uygulama "Bu karekodla ödeme zaten yapıldı" mesajı göstermeli | M | G4 |
-| FR-27 | Sistem, başarısız karekod okuma denemelerini kaydetmeli ve okuma hatası oranı raporlanabilmeli | S | G5 |
-**Öncelik notu (FR-03):** Must değil Should, çünkü karekod okunamasa da kullanıcı tekrar deneyebilir ya da başka bir yöntemle ödeyebilir; ürün bu özellik olmadan da canlıya çıkabilir. Ancak her başarısız okuma, kaybedilen bir işlem demek. Lansmandan sonra okuma hatası oranı izlenecek (FR-27); oran %5'in üzerine çıkarsa FR-03 Must'a yükseltilecek.
+| FR-27 | Sistem, başarısız karekod okuma denemelerini (kamera açılıp karekod okutulmadan kapatılması ya da elle girişe geçilmesi) kaydetmeli ve okuma hatası oranı raporlanabilmeli | S | G5 |
 
 ### 3.2 Onay
 
@@ -44,6 +43,7 @@ Kaynak: **G** = Gap Analizi satırı · **K** = Proje Künyesi kararı
 | FR-06 | Onay ekranında işyeri adı ve ödeme tutarı gösterilmeli | M | G6 |
 | FR-07 | Ödeme, biyometrik doğrulama ya da uygulama şifresiyle onaylanmadan gerçekleşmemeli | M | G6 |
 | FR-08 | Onay 60 saniye içinde verilmezse sistem işlemi iptal etmeli ve "İşlem zaman aşımına uğradı" mesajı göstermeli | M | G7 |
+| FR-28 | Kullanıcı onay ekranında ödemeden vazgeçebilmeli; vazgeçerse ödeme yapılmamalı ve bakiye değişmemeli | M | G6 |
 
 ### 3.3 Kontroller
 

@@ -1,6 +1,6 @@
 # Proje Künyesi: Karekod ile Ödeme
 
-**Kurum:** PayKolay (kurgusal elektronik para kuruluşu) · **Doküman sahibi:** Mehmet Eren Özdil, İş Analisti · **Sürüm:** 1.1
+**Kurum:** PayKolay (kurgusal elektronik para kuruluşu) · **Doküman sahibi:** Mehmet Eren Özdil, İş Analisti · **Sürüm:** 1.3
 
 ## 1. Arka plan
 
@@ -98,6 +98,7 @@ Mobil uygulama üzerinden yapılan işyeri ödemelerinin hacmini **bir yıl içi
 
 - Ödeme yalnızca PayKolay bakiyesinden mi yapılacak, yoksa uygulamaya tanımlı banka kartı da ödeme kaynağı olarak seçilebilecek mi? Bakiye yetmezse eksik tutar karttan tamamlanacak mı? *(Ürün Müdürü, Risk ve Uyum)*
 - Günlük karekod limitinin üst sınırı ve yeni kullanıcılar için varsayılan limit ne olacak? *(Risk ve Uyum)*
+- Risk ve Uyum üst sınırı düşürürse, mevcut limiti yeni üst sınırın üzerinde kalan kullanıcıların limiti ne olacak? Otomatik olarak yeni sınıra mı indirilecek, kullanıcıya bildirim gidecek mi? *(Risk ve Uyum, Ürün Müdürü)*
 
 ## 10. Kararlar
 
