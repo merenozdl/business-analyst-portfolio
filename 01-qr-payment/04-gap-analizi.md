@@ -1,6 +1,6 @@
 # Gap Analizi: Karekod ile Ödeme
 
-As-is ve to-be süreçleri arasındaki farklar ve her farkın doğurduğu ihtiyaç. Son sütundaki her madde, BRD'de bir ya da daha fazla gereksinime dönüşecek.
+As-is ve to-be süreçleri arasındaki farklar ve her farkın doğurduğu ihtiyaç. Son sütundaki maddeler BRD'de (05) gereksinimlere dönüştürülmüştür.
 
 | # | Konu | Mevcut durum (as-is) | Hedef durum (to-be) | Doğan ihtiyaç |
 | --- | --- | --- | --- | --- |

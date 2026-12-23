@@ -2,12 +2,8 @@
 PayKolay - İade Sürecinin İyileştirilmesi
 Sentetik veri üretimi: isyerleri.csv, talepler.csv, olay_gunlugu.csv
 
-Veri tamamen kurgusaldır. Bugünkü (as-is) sürecin davranışı aşağıdaki
-varsayımlarla koda gömülmüştür; analizde bu varsayımları bilmiyormuş gibi
-davranıp SQL ile bulmaya çalışıyoruz.
-
-Çalıştırmak için:  python veri_uret.py
-Aynı SEED ile her çalıştırmada aynı veri üretilir.
+Veri tamamen kurgusaldır. Mevcut (as-is) sürecin davranışı aşağıdaki
+varsayımlarla tanımlanır. Sabit SEED sayesinde sonuçlar tekrar üretilebilir.
 """
 from datetime import datetime, timedelta, date
 from pathlib import Path

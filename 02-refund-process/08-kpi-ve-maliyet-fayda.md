@@ -20,16 +20,16 @@
 
 - **K1 hakkında:** Künyedeki hedef 3 gün. Simülasyon 1. aşama için yaklaşık 3,1 gün gösteriyor; hedefe 2. aşamayla (yaklaşık 2,8 gün) ulaşılması bekleniyor.
 - **K4 hakkında:** Bugünkü oran işyerine soru sorulan bütün talepler için. Yeni süreçte çift ve başarısız ödemeler bu orana girmeyecek.
-- **D1 eşiği neden %0,9?** Son 6 ayda aylık oran %0,47 ile %0,85 arasında değişti. Eşik bu doğal dalgalanmanın üstünde olmalı ki her ay yanlış alarm vermesin.
+- **D1 eşiğinin gerekçesi:** Son 6 ayda aylık oran %0,47 ile %0,85 arasında değişti. %0,9 eşiği, yanlış alarmı önlemek için bu doğal dalgalanmanın üzerinde belirlendi.
 
 ## 2. İzleme panosu
 
 | Bölüm | Görsel | Cevapladığı soru |
 | --- | --- | --- |
-| Üst sıra | K1, K2, K3 ve D1 kartları; hedef ve geçen aya göre değişim | Durum iyi mi? |
+| Üst sıra | K1, K2, K3 ve D1 kartları; hedef ve geçen aya göre değişim | Hedeflere göre durum nedir? |
 | Orta | Ortalama ve P90 süresinin haftalık çizgi grafiği, hedef çizgisiyle | İyileşme kalıcı mı? |
-| Alt sol | Bekleme nedenlerine göre çubuk grafik (Pareto) | Süre şimdi nerede kayboluyor? |
-| Alt sağ | İşyeri tipine göre yanıt süresi | Kiminle görüşmeliyiz? |
+| Alt sol | Bekleme nedenlerine göre çubuk grafik (Pareto) | Bekleme hangi adımlarda oluşuyor? |
+| Alt sağ | İşyeri tipine göre yanıt süresi | Hangi işyeri grubu gecikiyor? |
 
 **Filtreler:** dönem, talep nedeni, işyeri tipi, kanal.
 
@@ -59,14 +59,14 @@ GROUP BY s.ay
 ORDER BY s.ay;
 ```
 
-## 3. Kontrol planı: eşik aşılırsa ne yapılacak?
+## 3. Kontrol planı
 
 | Durum | İlk adım | Sorumlu |
 | --- | --- | --- |
-| K1 veya K2 iki hafta üst üste eşiği aşarsa | Pareto grafiğine bakıp hangi beklemenin uzadığını bul | Operasyon Müdürü |
-| K4 düşerse | Geç yanıt veren işyerlerini listele, İşyeri İlişkileri görüşsün | İşyeri İlişkileri |
-| K5 yükselirse | Eksik kalan form alanlarını bul, formu düzelt | Çağrı merkezi ekip lideri |
-| **D1 eşiği aşarsa** | Kayıttan kontrol kuralını durdur, haksız çıkan iadeleri incele | Risk ve Uyum |
+| K1 veya K2 iki hafta üst üste eşiği aşarsa | Pareto grafiğinden uzayan beklemenin belirlenmesi | Operasyon Müdürü |
+| K4 düşerse | Geç yanıt veren işyerlerinin listelenmesi ve bu işyerleriyle görüşülmesi | İşyeri İlişkileri |
+| K5 yükselirse | Eksik kalan form alanlarının belirlenmesi ve formun düzeltilmesi | Çağrı merkezi ekip lideri |
+| **D1 eşiği aşarsa** | Kayıttan kontrol kuralının durdurulması ve haksız çıkan iadelerin incelenmesi | Risk ve Uyum |
 
 **Pilot:** Yeni süreç bütün şirkete açılmadan önce 4 hafta boyunca taleplerin bir bölümünde denenmeli. Kuyruğun gerçekten kısalıp kısalmadığı ve D1'in artıp artmadığı burada görülür.
 
@@ -82,11 +82,11 @@ ORDER BY s.ay;
 | **1. yıl net kazanç** | **-409 bin TL** | **2,8 milyon TL** | **5,0 milyon TL** |
 | 1. yıl ROI | -%30 | %343 | %748 |
 
-**En kritik varsayım:** Kazanılan saat kendiliğinden para etmez. Ekip aynı kalır ve boşalan süre kullanılmazsa tasarruf yalnızca kâğıt üzerinde olur. Baz senaryoda yatırımın bir yılda geri dönmesi için kazanılan sürenin **en az %14'ü** değerlendirilmeli; kötümser senaryoda bu oran %32.
+**En kritik varsayım:** Kazanılan süre kendiliğinden tasarrufa dönüşmez; boşalan süre başka işlere yönlendirilmezse mali fayda gerçekleşmez. Baz senaryoda yatırımın bir yılda geri dönmesi için kazanılan sürenin **en az %14'ü** değerlendirilmeli; kötümser senaryoda bu oran %32.
 
 **Hesaba katılmayanlar:** müşteri memnuniyeti, karekod kullanımına etkisi, şikâyetlerdeki azalma. Bunlar olumlu etkiler; ölçülmedikleri için rakam verilmedi.
 
-**Varsayım olan sayılar:** çalışan maliyeti (65.000 TL/ay), geliştirme günü maliyeti (10.000 TL) ve gün sayıları, bildirim birim maliyeti, değerlendirilen süre oranı. Talep sayısı, operasyon süresi ve arama sayısı veriden geliyor.
+**Varsayıma dayanan değerler:** çalışan maliyeti (65.000 TL/ay), geliştirme günü maliyeti (10.000 TL) ve gün sayıları, bildirim birim maliyeti, değerlendirilen süre oranı. Talep sayısı, operasyon süresi ve arama sayısı veriden geliyor.
 
 ## 5. Öneri
 

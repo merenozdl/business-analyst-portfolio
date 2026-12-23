@@ -2,7 +2,7 @@
 
 Mehmet Eren Özdil · [GitHub](https://github.com/merenozdl)
 
-Business analysis projects built end to end: from the business problem to process models, requirements, a Jira backlog, wireframes, traceability and acceptance tests. The companies are fictional; the documents are in Turkish and each project has an English README.
+This portfolio presents end-to-end business analysis projects, from the business problem to process models, requirements, a Jira backlog, wireframes, traceability and acceptance tests. The companies are fictional. The documents are in Turkish, and each project has an English README.
 
 | # | Project | What it covers | Status |
 | --- | --- | --- | --- |
@@ -14,4 +14,4 @@ Business analysis projects built end to end: from the business problem to proces
 
 ---
 
-*Türkçe:* Uçtan uca iş analizi projeleri: iş probleminden süreç modellerine, gereksinimlere, Jira backlog'una, wireframe'lere, izlenebilirlik matrisine ve kabul testlerine kadar. Her projenin Türkçe README'si proje klasöründe.
+*Türkçe:* Bu portföy; iş probleminden süreç modellerine, gereksinimlere, Jira backlog'una, wireframe'lere, izlenebilirlik matrisine ve kabul testlerine uzanan uçtan uca iş analizi projelerinden oluşur. Şirketler kurgusaldır. Her projenin Türkçe README'si proje klasöründedir.

@@ -1,12 +1,11 @@
 """
 PayKolay - İade Sürecinin İyileştirilmesi
-Pareto grafiği: beklemenin ne kadarı hangi nedenden geliyor?
+Pareto grafiği: bekleme süresinin nedenlere dağılımı
 
-Hesap, 03-mevcut-durum-analizi.sql dosyasındaki 2. sorguyla aynıdır:
+Hesap, 03-mevcut-durum-analizi.sql dosyasındaki Soru 2 ile aynıdır:
 bir adımın önündeki bekleme = adımın başlangıcı - önceki adımın bitişi.
 
-Çalıştırmak için (önce veri_uret.py):  python pareto.py
-Çıktı: ../05-pareto.png
+Girdi: olay_gunlugu.csv · Çıktı: ../05-pareto.png
 """
 from pathlib import Path
 
@@ -16,7 +15,7 @@ import pandas as pd
 VERI = Path(__file__).resolve().parent
 CIKTI = VERI.parent / "05-pareto.png"
 
-# Hangi adımın önündeki bekleme hangi nedene yazılıyor?
+# Her adımın önündeki beklemenin yazıldığı neden
 NEDEN = {
     "İşyeri yanıtladı": "İşyeri yanıtını\nbekleme",
     "İşyerine hatırlatma yapıldı": "İşyeri yanıtını\nbekleme",
@@ -29,14 +28,14 @@ NEDEN = {
     "Risk kontrolü yapıldı": "Risk\nkontrolü",
 }
 
-# 1. Beklemeleri hesapla (SQL'deki LAG'in karşılığı: groupby + shift)
+# Bekleme süresi: SQL'deki LAG'in karşılığı groupby + shift
 olaylar = pd.read_csv(VERI / "olay_gunlugu.csv", parse_dates=["baslangic", "bitis"])
 olaylar = olaylar[olaylar.aktivite != "Müşteri tekrar aradı"]
 olaylar = olaylar.sort_values(["talep_id", "baslangic", "olay_id"])
 onceki_bitis = olaylar.groupby("talep_id")["bitis"].shift()
 olaylar["bekleme_gun"] = (olaylar.baslangic - onceki_bitis).dt.total_seconds() / 86400
 
-# 2. Nedene göre topla, büyükten küçüğe sırala, birikimli payı bul
+# Nedenlere göre toplam pay ve birikimli pay
 toplam = olaylar.groupby(olaylar.aktivite.map(NEDEN))["bekleme_gun"].sum()
 pay = (100 * toplam / olaylar.bekleme_gun.sum()).sort_values(ascending=False)
 birikimli = pay.cumsum()
@@ -44,7 +43,7 @@ print(pd.DataFrame({"pay": pay, "birikimli": birikimli}).round(1)
       .rename(index=lambda x: x.replace("\n", " ")).to_string())
 
 
-# 3. Çiz: çubuk = pay, çizgi = birikimli pay
+# Çubuklar payı, çizgi birikimli payı gösterir
 def yuzde(x):
     return f"%{x:.1f}".replace(".", ",")
 

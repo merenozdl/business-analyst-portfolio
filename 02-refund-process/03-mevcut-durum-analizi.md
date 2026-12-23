@@ -7,9 +7,9 @@
 
 ## Özet
 
-**Süre çalışırken değil, beklerken kayboluyor.** Bir talep ortalama 8,5 gün açık kalıyor, ama üzerinde yalnızca 48 dakika çalışılıyor. Beklemenin %50'si işyerinin cevabını, %43'ü operasyon kuyruğunu beklemekle geçiyor. Taleplerin %38'inde ise işyerine sormak gerekmiyor olabilir: işyeri bu talepleri neredeyse hiç reddetmiyor ve cevap PayKolay'ın kendi kayıtlarından doğrulanabilir.
+**Sürenin neredeyse tamamı beklemede geçiyor.** Bir talep ortalama 8,5 gün açık kalıyor, ancak üzerinde yalnızca 48 dakika çalışılıyor. Beklemenin %50'si işyerinin cevabını, %43'ü operasyon kuyruğunu beklemekle geçiyor. Taleplerin %38'inde ise işyerine sormak gerekmiyor olabilir: işyeri bu talepleri neredeyse hiç reddetmiyor ve cevap PayKolay'ın kendi kayıtlarından doğrulanabilir.
 
-## 1. Rapordaki sayılar doğru mu?
+## 1. Rapor değerlerinin doğrulanması
 
 | Ölçüt | Rapor | Veri | Sonuç |
 | --- | --- | --- | --- |
@@ -21,17 +21,17 @@
 
 Medyan 8,0 gün, P90 14,0 gün. Medyan ortalamaya yakın olduğu için sorun birkaç aşırı geciken talep değil, **sürecin geneli yavaş**. Taleplerin yalnızca %4,1'i 3 gün içinde kapanıyor.
 
-## 2. Süre nerede kayboluyor?
+## 2. Beklemenin sürece dağılımı
 
-| Kimi bekliyoruz? | Önünde beklenen adımlar | Toplam beklemedeki pay |
+| Beklenen taraf | Önünde beklenen adımlar | Toplam beklemedeki pay |
 | --- | --- | --- |
 | İşyeri | İşyeri yanıtladı (%28,7), İşyerine hatırlatma yapıldı (%21,4) | **%50,1** |
 | Operasyon kuyruğu | Talep incelendi (%29,4), İade onaylandı (%10,1), Talep yeniden incelendi (%2,4), Müşteriye red bildirildi (%1,1) | **%43,0** |
 | Finans, müşteri, risk | Bakiyeye yüklendi (%3,4), Müşteri eksik bilgiyi iletti (%2,8), Risk kontrolü (%0,7) | %6,9 |
 
-Hatırlatmayı operasyon yapıyor, ama ondan önceki ortalama 6 gün işyerinin cevabını beklemekle geçtiği için işyeri beklemesi sayıldı.
+Hatırlatmayı operasyon yapıyor; ancak öncesindeki ortalama 6 gün işyerinin cevabını beklemekle geçtiği için bu süre işyeri beklemesi olarak sınıflandırıldı.
 
-## 3. Hangi işyerleri geciktiriyor?
+## 3. İşyeri tipine göre yanıt süresi
 
 | İşyeri tipi | Talep | İşyeri yanıt süresi |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Hatırlatmayı operasyon yapıyor, ama ondan önceki ortalama 6 gün işyerinin 
 
 Küçük işletmeler 2,5 kat daha geç yanıt veriyor.
 
-## 4. Her talepte işyerine sormak gerekli mi?
+## 4. İşyeri onayının gerekliliği
 
 | Talep nedeni | Pay | Red oranı |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Küçük işletmeler 2,5 kat daha geç yanıt veriyor.
 
 İlk iki neden taleplerin **%37,9'u**. İkisi de PayKolay'ın kendi işlem kayıtlarından kontrol edilebilir. Yanlış tutar ve ürün iadesinde red oranı yüksek olduğu için işyerinin görüşü gerekli.
 
-## 5. Uzun süre çağrı merkezine nasıl yansıyor?
+## 5. Çözüm süresinin çağrı merkezine etkisi
 
 | Çözüm süresi | Talep | Tekrar arayan | Toplam tekrar arama |
 | --- | --- | --- | --- |

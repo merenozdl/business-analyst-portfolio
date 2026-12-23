@@ -1,13 +1,13 @@
 """
 PayKolay - İade Sürecinin İyileştirilmesi
-To-be simülasyonu: aynı 23.864 talep yeni sürece girseydi ne kadar sürerdi?
+To-be simülasyonu: aynı 23.864 talebin yeni süreçteki tahmini süresi
 
 Yöntem: İyileştirmeler as-is sürecin üstüne sırayla eklenir ve her adımda
 süre yeniden hesaplanır. İlk satır (as-is) gerçek veriyle karşılaştırılarak
 modelin güvenilirliği kontrol edilir. Sonuçlar tahmindir; varsayımlar
 07-gap-analizi-ve-iyilestirmeler.md dosyasında listelenmiştir.
 
-Çalıştırmak için (önce veri_uret.py):  python simulasyon.py
+Girdi: talepler.csv, isyerleri.csv
 """
 from datetime import date, timedelta
 from pathlib import Path
@@ -92,7 +92,7 @@ def simule_et(kendi_kaydi=False, form_yonlendirme=False, erken_hatirlatma=False,
             if zincir:
                 yanit_t = sonraki_mesai(yanit_t)
             sure_sonu = t + timedelta(days=2)
-            if erken_hatirlatma and yanit_t > sure_sonu:       # süre doldu
+            if erken_hatirlatma and yanit_t > sure_sonu:       # 2 günlük yanıt süresi doldu
                 if x.tutar <= otomatik_onay_limiti:
                     otomatik, t = True, sure_sonu
                 else:                                          # operasyon işyerini arayıp karar verir
@@ -103,7 +103,7 @@ def simule_et(kendi_kaydi=False, form_yonlendirme=False, erken_hatirlatma=False,
                 t = kuyrukta(yanit_t, 0.4)
                 op_dk += 7.5
         if x.tutar > 1000 and not red and not otomatik:
-            t = kuyrukta(t, 0.9)                               # Risk kontrolü değişmiyor
+            t = kuyrukta(t, 0.9)                               # risk kontrolü yeni süreçte de korunur
 
         iade = otomatik or not red
         son = sonraki_yukleme(t, saatler) if iade else t

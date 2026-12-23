@@ -5,7 +5,7 @@
 
 ## Özet
 
-Beş iyileştirmeyle ortalama çözüm süresinin 8,5 günden **yaklaşık 3,1 güne**, tekrar arama oranının %45,7'den **yaklaşık %16'ya** inmesi bekleniyor. Tekrar arama hedefi (≤%20) tutuyor. Süre hedefi (≤3 gün) 1. aşamada kıl payı kaçıyor; ödeme kaydını sistemin otomatik kontrol ettiği 2. aşamayla yaklaşık 2,8 güne iniyor. Bu değerler simülasyon tahminidir, pilotla doğrulanmalıdır.
+Beş iyileştirmeyle ortalama çözüm süresinin 8,5 günden **yaklaşık 3,1 güne**, tekrar arama oranının %45,7'den **yaklaşık %16'ya** inmesi bekleniyor. Tekrar arama hedefi (≤%20) tutuyor. Süre hedefi (≤3 gün) 1. aşamada az farkla yakalanamıyor; ödeme kaydını sistemin otomatik kontrol ettiği 2. aşamayla yaklaşık 2,8 güne iniyor. Bu değerler simülasyon tahminidir, pilotla doğrulanmalıdır.
 
 ## 1. Gap analizi
 
@@ -25,20 +25,20 @@ Risk kontrolü (1.000 TL üzeri) **değişmiyor**: beklemenin yalnızca %0,7'si,
 
 ## 2. İyileştirmelerin beklenen etkisi
 
-Aynı 23.864 talep yeni süreçten geçseydi ne olurdu? İyileştirmeler sırayla eklendi ([simulasyon.py](02-veri/simulasyon.py)).
+Etki, aynı 23.864 talep yeni süreçten geçirilerek simülasyonla tahmin edildi. İyileştirmeler sırayla eklendi ([simulasyon.py](02-veri/simulasyon.py)).
 
 | Adım | Ortalama süre | P90 | Tekrar arama | Operasyon işi (dk/talep) |
 | --- | --- | --- | --- | --- |
 | Bugün (model) | 8,5 gün | 14,0 | %45,7 | 34 |
-| + Çift ve başarısız ödemede kendi kaydımızdan kontrol | 6,6 gün | 12,8 | %35,3 | 27 |
+| + Çift ve başarısız ödemede PayKolay kaydından kontrol | 6,6 gün | 12,8 | %35,3 | 27 |
 | + Zorunlu form ve otomatik yönlendirme | 4,6 gün | 9,1 | %25,0 | 12 |
 | + 1. gün hatırlatma, 2. gün karar | 4,0 gün | 7,1 | %20,8 | 16 |
 | + Günde üç yükleme | 3,8 gün | 6,9 | %19,7 | 16 |
 | + Azalan iş yüküyle kuyruğun yarıya inmesi | **3,1 gün** | 5,9 | **%16,2** | 16 |
 
-**Model güvenilir mi?** Bugünkü süreci çalıştırdığımızda 8,48 gün üretiyor; gerçek değer 8,53 gün.
+**Modelin doğrulanması:** Model mevcut süreç için ortalama 8,48 gün üretiyor; ölçülen değer 8,53 gün.
 
-**En belirsiz varsayım kuyruk.** Talep başına operasyon işi 34 dakikadan 16 dakikaya indiği için kuyruğun yarıya inmesi makul, ama garanti değil:
+**En belirsiz varsayım kuyruk süresi.** Talep başına operasyon işi 34 dakikadan 16 dakikaya indiği için kuyruğun yarıya inmesi makul bir beklenti, ancak kesin değil:
 
 | Kuyruk süresi | Değişmezse | Dörtte bir azalırsa | Yarıya inerse | Dörtte bire inerse |
 | --- | --- | --- | --- | --- |

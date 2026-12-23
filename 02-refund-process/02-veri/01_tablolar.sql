@@ -1,5 +1,4 @@
--- PayKolay İade Süreci: tabloları oluştur
--- DBeaver'da bootcamp veritabanına bağlıyken çalıştır (Alt+X ile tüm script)
+-- PayKolay iade süreci: şema ve tablolar
 
 CREATE SCHEMA IF NOT EXISTS iade;
 
@@ -21,7 +20,7 @@ CREATE TABLE iade.talepler (
     tutar                 NUMERIC(10,2) NOT NULL,
     sonuc                 VARCHAR(20)   NOT NULL,   -- İade edildi / Reddedildi
     kapanis_zamani        TIMESTAMP     NOT NULL,
-    sonradan_geri_alindi  BOOLEAN       NOT NULL    -- iade yapıldıktan sonra haksız çıkıp geri alındı mı
+    sonradan_geri_alindi  BOOLEAN       NOT NULL    -- denge ölçütü: haksız çıktığı için geri alınan iade
 );
 
 CREATE TABLE iade.olay_gunlugu (

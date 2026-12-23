@@ -1,8 +1,8 @@
--- PayKolay İade Süreci: SQL ile mevcut durum analizi (Measure)
--- PostgreSQL · şema: iade · bulgular: 03-mevcut-durum-analizi.md
+-- PayKolay iade süreci: mevcut durum analizi (Measure)
+-- Bulgular: 03-mevcut-durum-analizi.md
 
 -- ------------------------------------------------------------
--- Soru 1: Rapordaki "ortalama 9 gün" doğru mu?
+-- Soru 1: Rapordaki "ortalama 9 gün" değerinin doğrulanması
 -- ------------------------------------------------------------
 WITH sureler AS (
     SELECT talep_id,
@@ -17,9 +17,9 @@ SELECT COUNT(*)                                                              AS 
 FROM sureler;
 
 -- ------------------------------------------------------------
--- Soru 2: Süre hangi adımda kayboluyor?
+-- Soru 2: Sürenin kaybolduğu adımlar
 -- Her satır, o adım başlamadan önceki beklemeyi gösterir.
--- Müşterinin tekrar araması sürecin adımı olmadığı için çıkarıldı.
+-- Müşterinin tekrar araması süreç adımı olmadığı için hesaba katılmaz.
 -- ------------------------------------------------------------
 WITH adimlar AS (
     SELECT talep_id, aktivite, baslangic,
@@ -49,7 +49,7 @@ FROM iade.olay_gunlugu
 WHERE aktivite <> 'Müşteri tekrar aradı';
 
 -- ------------------------------------------------------------
--- Soru 3: Hangi işyerleri geciktiriyor?
+-- Soru 3: İşyeri tipine göre yanıt süresi
 -- ------------------------------------------------------------
 WITH isyeri_suresi AS (
     SELECT talep_id,
@@ -68,7 +68,8 @@ GROUP BY i.isyeri_tipi
 ORDER BY isyeri_bekleme_gun DESC;
 
 -- ------------------------------------------------------------
--- Soru 4: Her talepte işyerine sormak gerekli mi?
+-- Soru 4: Talep nedenine göre işyerinin red oranı
+-- Red oranı çok düşükse işyerine sormak gereksiz bir bekleme yaratıyor olabilir
 -- ------------------------------------------------------------
 SELECT talep_nedeni,
        COUNT(*)                                                                  AS talep_sayisi,
@@ -79,8 +80,8 @@ GROUP BY talep_nedeni
 ORDER BY red_yuzde;
 
 -- ------------------------------------------------------------
--- Soru 5: Süre uzayınca müşteri daha çok mu arıyor?
--- LEFT JOIN: hiç aramayan müşteriler de hesaba girsin
+-- Soru 5: Çözüm süresi ile tekrar arama ilişkisi
+-- LEFT JOIN, hiç aramayan müşterileri de hesaba katar
 -- ------------------------------------------------------------
 WITH aramalar AS (
     SELECT talep_id, COUNT(*) AS arama_sayisi
@@ -106,7 +107,7 @@ GROUP BY 1
 ORDER BY 1;
 
 -- ------------------------------------------------------------
--- Soru 6: Denge ölçütü, sonradan haksız çıkan iade oranı
+-- Soru 6: Denge ölçütü olarak sonradan haksız çıkan iade oranı
 -- ------------------------------------------------------------
 SELECT COUNT(*)                                     AS iade_sayisi,
        COUNT(*) FILTER (WHERE sonradan_geri_alindi) AS haksiz_iade,

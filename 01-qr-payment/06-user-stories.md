@@ -196,7 +196,8 @@ Bir story ancak aşağıdakilerin hepsi sağlandığında "bitti" sayılır:
 
 ---
 
-## Görevler 
+## Görevler
+
 | ID | Görev | Kaynak |
 | --- | --- | --- |
 | QR-23 | Canlıya geçişten önce çağrı merkezi ekibine eğitim ver ve karekod sorunları için çözüm prosedürünü hazırla | TR-01 |

@@ -9,7 +9,7 @@ Gecikmenin iki ana kaynağı var: işyerinin yanıtını beklemek (%50,1) ve ilk
 
 Bu dokümanda her neden iki gruptan birinde: **✓ veriyle doğrulandı** ya da **? varsayım, görüşmeyle doğrulanacak**.
 
-## 1. Pareto: önce hangisine bakmalı?
+## 1. Pareto: öncelikli bekleme nedenleri
 
 ![Pareto](05-pareto.png)
 
@@ -25,7 +25,7 @@ Bu dokümanda her neden iki gruptan birinde: **✓ veriyle doğrulandı** ya da 
 | Yeniden inceleme | %2,4 | %99,3 |
 | Risk kontrolü | %0,7 | %100 |
 
-**Sonuç:** İyileştirmeler önce ilk iki nedene yönelmeli. Risk kontrolünü kaldırmak süreye en fazla %0,7 etki eder; buna karşılık kontrolü zayıflatır. Bu yüzden dokunulmamalı.
+**Sonuç:** İyileştirmeler önce ilk iki nedene yönelmeli. Risk kontrolünü kaldırmak süreye en fazla %0,7 etki eder; buna karşılık kontrolü zayıflatır. Bu nedenle risk kontrolü korunmalıdır.
 
 ## 2. Balık kılçığı: olası nedenler
 
@@ -33,19 +33,19 @@ Bu dokümanda her neden iki gruptan birinde: **✓ veriyle doğrulandı** ya da 
 
 ## 3. 5 Neden
 
-### Zincir A: İşyeri yanıtını neden bekliyoruz?
+### Zincir A: İşyeri yanıtının beklenmesi
 
 | | Soru | Cevap | Dayanak |
 | --- | --- | --- | --- |
 | 1 | Talep neden 8,5 gün sürüyor? | Beklemenin yarısı işyerinin yanıtını beklemekle geçiyor | ✓ Pareto |
-| 2 | Neden işyerini bekliyoruz? | Her talepte işyerine soruluyor (23.864 / 23.864) | ✓ Olay günlüğü |
+| 2 | İşyerinin yanıtı neden bekleniyor? | Her talepte işyerine soruluyor (23.864 / 23.864) | ✓ Olay günlüğü |
 | 3 | Neden her talepte soruluyor? | Süreçte tek yol var, talep nedenine göre ayrım yapılmıyor | ✓ As-is BPMN |
 | 4 | Neden ayrım yapılmıyor? | Operasyon, ödemenin işyerine ulaşıp ulaşmadığını kendi ekranından göremiyor | ? Operasyon ekibi |
 | 5 | Neden göremiyor? | Karekod lansmanında iade kapsam dışı bırakıldı; işlem durumu operasyon ekranına eklenmedi | ? Yazılım ekibi |
 
 **Kök neden A:** Karekodun kendi iade süreci hiç tasarlanmadı. PayKolay'ın elindeki ödeme kaydı sürece bağlı olmadığı için, cevabı bilinen taleplerde bile işyerine soruluyor.
 
-### Zincir B: Talep ilk inceleme için neden 2,5 gün bekliyor?
+### Zincir B: İlk inceleme kuyruğu (ortalama 2,5 gün)
 
 | | Soru | Cevap | Dayanak |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Bu dokümanda her neden iki gruptan birinde: **✓ veriyle doğrulandı** ya da 
 
 | Kök neden | İyileştirme yönü |
 | --- | --- |
-| A. Ödeme kaydı sürece bağlı değil | Başarısız ve çift ödemelerde (%37,9) işyerine sormadan kendi kaydımızdan kontrol |
+| A. Ödeme kaydı sürece bağlı değil | Başarısız ve çift ödemelerde (%37,9) işyerine sormadan PayKolay kaydından kontrol |
 | B. Talepler girişte sınıflandırılmıyor | Talep açılırken nedenine göre yönlendirme ve zorunlu bilgi formu |
 | İşyeri geç yanıt veriyor (küçük işletme 5,7 gün) | Daha erken otomatik hatırlatma; yanıt süresi kuralı |
 | Müşteri durumu göremiyor | Her durum değişikliğinde bilgilendirme |

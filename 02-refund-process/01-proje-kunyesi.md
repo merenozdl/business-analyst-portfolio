@@ -23,7 +23,7 @@ Son 6 ayda karekod ödemeleri için açılan iade ve itiraz taleplerinin çözü
 | Aynı talep için birden fazla arayan müşteri oranı | %45,7 | ≤ %20 | Aynı dönem |
 | **Denge ölçütü:** Sonradan haksız çıkan iade oranı | %0,63 | Artmamalı | Aynı dönem |
 
-**Denge ölçütü neden var?** Süreyi kısaltmanın en kolay yolu, işyerine sormadan iadeyi hemen yapmaktır. Bu, sonradan haksız çıkan iadeleri ve para kaybını artırır. Denge ölçütü, bir hedefe ulaşırken başka bir şeyin bozulmadığını kontrol eder.
+**Denge ölçütünün gerekçesi:** Süreyi kısaltmanın en kolay yolu, işyerine sormadan iadeyi hemen yapmaktır; ancak bu, sonradan haksız çıkan iadeleri ve mali kaybı artırır. Denge ölçütü, süre hedefine ulaşılırken iade kalitesinin bozulmadığını izler.
 
 ## 4. Kapsam
 
@@ -100,5 +100,5 @@ Son 6 ayda karekod ödemeleri için açılan iade ve itiraz taleplerinin çözü
 | --- | --- |
 | Kapsam yalnızca karekod ödemelerine ait iade ve itirazlar | Problem en çok burada görülüyor; karekod lansmanında uygulama içi iade bilerek ertelenmişti. Kartlı ödemelerin itiraz süreci farklı kurallara bağlı |
 | Dolandırıcılık vakaları kapsam dışı | Farklı ekip, farklı süreç ve farklı mevzuat; Şüpheli İşlem Alarm Yönetimi projesinde ele alınacak |
-| Çift ve başarısız ödemelerde işyerine sorulmayacak, PayKolay'ın ödeme kaydından kontrol edilecek | Taleplerin %37,9'u; işyeri bunları neredeyse hiç reddetmiyor (%0,8 ve %2,6) ve cevap kendi kayıtlarımızda |
+| Çift ve başarısız ödemelerde işyerine sorulmayacak, PayKolay'ın ödeme kaydından kontrol edilecek | Taleplerin %37,9'u; işyeri bunları neredeyse hiç reddetmiyor (%0,8 ve %2,6) ve cevap PayKolay'ın kendi kayıtlarında |
 | İşyeri 2 gün içinde yanıt vermezse iade otomatik onaylanmayacak, kararı operasyon verecek | 250 TL sınırlı otomatik onay süreyi yalnızca yarım gün kısaltıyor, haksız iade oranını yaklaşık 7 katına çıkarıyor (bkz. [07](07-gap-analizi-ve-iyilestirmeler.md)) |
