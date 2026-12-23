@@ -58,8 +58,9 @@ I first proposed approving refunds up to 250 TL automatically when the merchant 
 
 ```bash
 cd 02-veri
-pip install pandas numpy
+pip install pandas numpy matplotlib
 python veri_uret.py     # creates the three CSV files
+python pareto.py        # draws the Pareto chart
 python simulasyon.py    # prints the impact tables
 ```
 
@@ -67,4 +68,4 @@ For the SQL analysis, run `01_tablolar.sql` in PostgreSQL, import the CSVs in th
 
 ## Tools
 
-PostgreSQL · Python (pandas, NumPy) · draw.io (BPMN 2.0) · Excel
+PostgreSQL · Python (pandas, NumPy, matplotlib) · draw.io (BPMN 2.0) · Excel

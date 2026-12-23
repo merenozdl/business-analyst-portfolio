@@ -13,6 +13,8 @@ Bu dokümanda her neden iki gruptan birinde: **✓ veriyle doğrulandı** ya da 
 
 ![Pareto](05-pareto.png)
 
+*Grafik [02-veri/pareto.py](02-veri/pareto.py) ile olay günlüğünden üretildi; hesap [SQL dosyasındaki](03-mevcut-durum-analizi.sql) 2. soruyla aynı.*
+
 | Bekleme nedeni | Pay | Birikimli |
 | --- | --- | --- |
 | İşyeri yanıtını bekleme | %50,1 | %50,1 |

@@ -58,8 +58,9 @@
 
 ```bash
 cd 02-veri
-pip install pandas numpy
+pip install pandas numpy matplotlib
 python veri_uret.py     # üç CSV dosyasını oluşturur
+python pareto.py        # Pareto grafiğini çizer
 python simulasyon.py    # etki tablolarını yazdırır
 ```
 
@@ -67,4 +68,4 @@ SQL analizi için PostgreSQL'de `01_tablolar.sql` dosyasını çalıştırın, C
 
 ## Araçlar
 
-PostgreSQL · Python (pandas, NumPy) · draw.io (BPMN 2.0) · Excel
+PostgreSQL · Python (pandas, NumPy, matplotlib) · draw.io (BPMN 2.0) · Excel
