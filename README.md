@@ -8,7 +8,7 @@ This portfolio presents end-to-end business analysis projects, from the business
 | --- | --- | --- | --- |
 | 01 | [QR code payment for a mobile wallet](01-qr-payment/README.md) | Project charter, BPMN as-is/to-be, gap analysis, BRD (28 functional requirements), 17 user stories in Jira, 13 Figma wireframes, RTM, 18 UAT scenarios | Done |
 | 02 | [Refund process improvement](02-refund-process/README.md) | DMAIC: SQL analysis of a 222,754-row event log, as-is/to-be BPMN, root cause analysis, impact simulation, KPIs, cost-benefit model, management deck | Done |
-| 03 | Fraud alert management | Alert triage process for the fraud team | Planned |
+| 03 | [Fraud alert management](03-fraud-alert-management/README.md) | RACI, as-is/to-be BPMN, decision tables with alert rules tested on data, queue simulation with SLAs and KPIs, BRD (31 functional requirements), 22 user stories in Jira, 10 Figma wireframes, RTM, 20 UAT scenarios | Done |
 
 **Tools:** draw.io (BPMN 2.0) · Jira (Scrum) · Figma · PostgreSQL · Python · Excel · Git
 

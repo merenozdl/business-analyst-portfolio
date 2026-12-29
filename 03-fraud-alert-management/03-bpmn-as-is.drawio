@@ -1,0 +1,179 @@
+<?xml version="1.0" ?>
+<mxfile host="Electron">
+  <diagram name="as-is" id="d1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="pool" value="Şüpheli İşlem Alarmları: Mevcut Durum (as-is)" style="swimlane;html=1;childLayout=stackLayout;startSize=20;rounded=0;shadow=0;strokeWidth=1;horizontalStack=1;resizeParent=1;resizeParentMax=0;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1200" height="930" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane0" value="Müşteri" style="swimlane;html=1;startSize=20;fillColor=#ffffff;" vertex="1" parent="pool">
+          <mxGeometry x="0" y="20" width="170" height="910" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane1" value="PayKolay Sistemi" style="swimlane;html=1;startSize=20;fillColor=#ffffff;" vertex="1" parent="pool">
+          <mxGeometry x="170" y="20" width="400" height="910" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane2" value="Fraud ekibi" style="swimlane;html=1;startSize=20;fillColor=#ffffff;" vertex="1" parent="pool">
+          <mxGeometry x="570" y="20" width="430" height="910" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane3" value="Uyum" style="swimlane;html=1;startSize=20;fillColor=#ffffff;" vertex="1" parent="pool">
+          <mxGeometry x="1000" y="20" width="200" height="910" as="geometry"/>
+        </mxCell>
+        <mxCell id="s" value="İşlem başlatır" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=standard;symbol=general;" vertex="1" parent="lane0">
+          <mxGeometry x="70" y="65" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="yap" value="İşlemi gerçekleştir" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane1">
+          <mxGeometry x="30" y="50" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1" value="Para, alarmdan &lt;b&gt;önce&lt;/b&gt; çıkar" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane1">
+          <mxGeometry x="15" y="135" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="kural" value="Sabit kuralları çalıştır" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane1">
+          <mxGeometry x="230" y="50" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="g1" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;" vertex="1" parent="lane1">
+          <mxGeometry x="270" y="160" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t2" value="Kural tetiklendi mi?" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane1">
+          <mxGeometry x="325" y="158" width="72" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0" value="Alarm yok" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;" vertex="1" parent="lane1">
+          <mxGeometry x="180" y="170" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="liste" value="Alarmı ortak Excel listesine ekle" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane1">
+          <mxGeometry x="230" y="280" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2" value="Haftada &lt;b&gt;2.951&lt;/b&gt; alarm gelir,&lt;br&gt;ekip en çok &lt;b&gt;1.300&lt;/b&gt;'ünü inceler" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane1">
+          <mxGeometry x="25" y="287" width="180" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="al" value="Listeden sıradaki alarmı al" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane2">
+          <mxGeometry x="30" y="280" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3" value="Geliş sırası: tutar ve risk&lt;br&gt;&lt;b&gt;öne geçirmez&lt;/b&gt;&lt;br&gt;Yalnızca hafta içi 09–18" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane2">
+          <mxGeometry x="25" y="195" width="165" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="bilgi" value="Dört ayrı ekrandan bilgi topla" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane2">
+          <mxGeometry x="260" y="280" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n4" value="Alarm başına &lt;b&gt;15 dakika&lt;/b&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane2">
+          <mxGeometry x="255" y="208" width="150" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="g2" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;" vertex="1" parent="lane2">
+          <mxGeometry x="300" y="390" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t3" value="Şüpheli mi?" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="355" y="395" width="72" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="Kapandı" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;" vertex="1" parent="lane2">
+          <mxGeometry x="80" y="400" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="ara" value="Müşteriyi ara" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane2">
+          <mxGeometry x="260" y="495" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="g3" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;" vertex="1" parent="lane2">
+          <mxGeometry x="300" y="605" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t4" value="İşlem müşterinin mi?" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="355" y="602" width="72" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="Kapandı" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;" vertex="1" parent="lane2">
+          <mxGeometry x="80" y="615" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="n5" value="Karar gerekçesi &lt;b&gt;yazılmaz&lt;/b&gt;,&lt;br&gt;kurallar sonuçtan öğrenmez" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane2">
+          <mxGeometry x="25" y="500" width="170" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="don" value="Hesabı dondur, Uyum'a e-posta gönder" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane2">
+          <mxGeometry x="260" y="730" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uy" value="E-postayı değerlendir" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" vertex="1" parent="lane3">
+          <mxGeometry x="35" y="730" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n6" value="Süre ve sonuç&lt;br&gt;&lt;b&gt;takip edilmez&lt;/b&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;right=0;left=1;fillColor=#F8CECC;align=left;spacingLeft=6;fontSize=11;" vertex="1" parent="lane3">
+          <mxGeometry x="35" y="645" width="130" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="Değerlendirildi" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=end;symbol=terminate2;" vertex="1" parent="lane3">
+          <mxGeometry x="85" y="840" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="s" target="yap">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="yap" target="kural">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="kural" target="g1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g1" target="e0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t9" value="Hayır" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane1">
+          <mxGeometry x="222" y="164" width="42" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g1" target="liste">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t11" value="Evet" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane1">
+          <mxGeometry x="250" y="225" width="40" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="liste" target="al">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="al" target="bilgi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="bilgi" target="g2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g2" target="e1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t16" value="Hayır" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="200" y="393" width="45" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g2" target="ara">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t18" value="Evet" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="280" y="454" width="40" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="ara" target="g3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g3" target="e2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t21" value="Evet" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="200" y="608" width="45" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="g3" target="don">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t23" value="Hayır" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="lane2">
+          <mxGeometry x="278" y="675" width="45" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="e24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="don" target="uy">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="uy" target="e3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e26" style="edgeStyle=none;html=1;dashed=1;dashPattern=1 4;endArrow=none;startArrow=none;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="n1" target="yap">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e27" style="edgeStyle=none;html=1;dashed=1;dashPattern=1 4;endArrow=none;startArrow=none;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="n2" target="liste">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e28" style="edgeStyle=none;html=1;dashed=1;dashPattern=1 4;endArrow=none;startArrow=none;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="n3" target="al">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e29" style="edgeStyle=none;html=1;dashed=1;dashPattern=1 4;endArrow=none;startArrow=none;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="n4" target="bilgi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e30" style="edgeStyle=none;html=1;dashed=1;dashPattern=1 4;endArrow=none;startArrow=none;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="pool" source="n6" target="uy">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
